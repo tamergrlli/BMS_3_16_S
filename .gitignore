@@ -1,0 +1,29 @@
+# KiCad gecici, yedek ve kilit dosyalari
+*.bak
+*.bkp
+*-backups/
+_autosave-*
+*.kicad_prl
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.kicad_wks-bak
+*.lck
+~*.kicad_sch
+~*.kicad_pcb
+
+# Otomatik uretilen cikti klasorleri (isteginize gore acabilirsiniz)
+# gerbers/
+# fab/
+# plot/
+# drill/
+# assembly/
+# bom/
+# *.zip
+# *.gbr
+# *.drl
+# *.pos
+# *.csv
+
+# Editor ve isletim sistemi dosyalari
+.DS_Store
+Thumbs.db
